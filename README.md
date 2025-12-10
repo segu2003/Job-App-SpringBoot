@@ -1,4 +1,4 @@
-##🚀 Built a Job Application Web App using Spring Boot (JSP + MVC)
+## 🚀 Built a Job Application Web App using Spring Boot (JSP + MVC)
 I recently developed a basic Job Application web app using Spring Boot following the MVC architecture. This project helped me understand how to build server-side rendered applications using JSP, JSTL, and Spring MVC.
 - 🔧 Tech Stack & Dependencies
        - Spring Boot (Web MVC)
